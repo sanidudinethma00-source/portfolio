@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanidu Dinethma</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f5;
+    color:#1a1a1a;
+    overflow-x:hidden;
+}
+
+:root{
+    --main:#1d3342;
+    --soft:#5d7280;
+    --line:#d8d8d8;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(248,248,245,.90);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+    z-index:1000;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:2.5rem;
+    font-weight:800;
+    letter-spacing:-2px;
+    color:var(--main);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:32px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#1a1a1a;
+}
+
+nav a:hover{
+    color:var(--main);
+}
+
+/* GLOBAL */
+section{
+    min-height:100vh;
+    padding:110px 24px 60px;
+    display:flex;
+    align-items:center;
+}
+
+.wrap{
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:70px;
+    align-items:center;
+}
+
+.heroText small{
+    display:block;
+    margin-bottom:18px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--soft);
+}
+
+.heroText h1{
+    font-size:clamp(2.8rem,7vw,5.5rem);
+    line-height:1.05;
+    margin-bottom:18px;
+}
+
+.heroText p{
+    color:#4e4e4e;
+    max-width:560px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btnRow{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.mainBtn,
+.outlineBtn{
+    padding:15px 26px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.mainBtn{
+    background:var(--main);
+    color:white;
+}
+
+.outlineBtn{
+    border:1px solid #222;
+    color:#222;
+}
+
+.heroImage{
+    display:flex;
+    justify-content:center;
+}
+
+.heroImage img{
+    width:100%;
+    max-width:390px;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    border-radius:20px;
+    border:1px solid #ddd;
+    box-shadow:0 25px 50px rgba(0,0,0,.10);
+}
+
+/* CARD */
+.card{
+    background:white;
+    border:1px solid #e0e0e0;
+    border-radius:18px;
+    padding:42px;
+}
+
+.title{
+    font-size:2rem;
+    margin-bottom:18px;
+}
+
+.text{
+    color:#555;
+    line-height:1.8;
+}
+
+/* MEDIUM PREVIEW */
+.mediumBox{
+    margin-top:24px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.mediumImg img{
+    width:100%;
+    border-radius:16px;
+    border:1px solid #ddd;
+}
+
+.mediumContent h3{
+    font-size:1.5rem;
+    margin-bottom:14px;
+    color:var(--main);
+}
+
+.mediumContent p{
+    color:#555;
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+.mediumBtn{
+    display:inline-block;
+    padding:14px 22px;
+    background:var(--main);
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+/* FORM */
+form{
+    margin-top:28px;
+    display:grid;
+    gap:14px;
+}
+
+input, textarea{
+    padding:15px;
+    border:1px solid #d9d9d9;
+    border-radius:10px;
+    background:#fafafa;
+    font-size:1rem;
+}
+
+textarea{
+    min-height:160px;
+    resize:vertical;
+}
+
+button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:var(--main);
+    color:white;
+    cursor:pointer;
+}
+
+#done{
+    margin-top:15px;
+    color:#2f7a46;
+}
+
+/* FOOTER */
+footer{
+    padding:28px;
+    text-align:center;
+    border-top:1px solid #ddd;
+    color:#666;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+.hero,
+.mediumBox{
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+.heroText{
+    text-align:center;
+    order:2;
+}
+
+.heroText p{
+    margin:auto auto 28px;
+}
+
+.btnRow{
+    justify-content:center;
+}
+
+.heroImage{
+    order:1;
+}
+
+nav{
+    flex-direction:column;
+    gap:14px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+}
+
+.card{
+    padding:28px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav>
+
+<div class="logo">SD</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#notes">Article</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="home">
+<div class="wrap hero">
+
+<div class="heroText">
+<small>Student Developer</small>
+
+<h1>Sanidu <br> Dinethma</h1>
+
+<p>
+I build websites and digital interfaces while improving my technical
+skills through practical work. My focus is thoughtful design,
+clean structure, and continuous learning.
+</p>
+
+<div class="btnRow">
+<a href="#" class="mainBtn">Download CV</a>
+<a href="#contact" class="outlineBtn">Contact Me</a>
+</div>
+</div>
+
+<div class="heroImage">
+<img src="profile.jpg" alt="Sanidu">
+</div>
+
+</div>
+</section>
+
+<!-- MEDIUM ARTICLE -->
+<section id="notes">
+<div class="wrap card">
+
+<h2 class="title">Featured Article</h2>
+
+<div class="mediumBox">
+
+<div class="mediumImg">
+<img src="mediumwireframelayout.png" alt="Wireframing Article Preview">
+</div>
+
+<div class="mediumContent">
+<h3>What I Learned About Wireframing in Web Designing</h3>
+
+<p>
+A reflection on how wireframing improves planning, layout decisions,
+user flow, and overall efficiency before development begins.
+</p>
+
+<a href="https://medium.com/@sanidudinethma00/what-i-learned-about-wireframing-in-web-designing-71c9f3fc1198" target="_blank" class="mediumBtn">
+Read on Medium
+</a>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="wrap card">
+
+<h2 class="title">Contact</h2>
+
+<p class="text">
+If you'd like to connect regarding projects, opportunities, or academic collaboration, feel free to message me.
+</p>
+
+<form id="contactForm">
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Subject" required>
+<textarea placeholder="Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<div id="done"></div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Sanidu Dinethma
+</footer>
+
+<script>
+const form = document.getElementById("contactForm");
+const done = document.getElementById("done");
+
+form.addEventListener("submit", function(e){
+e.preventDefault();
+done.textContent = "Your message has been recorded successfully.";
+form.reset();
+});
+</script>
+
+</body>
+</html>
